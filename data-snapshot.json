@@ -1,0 +1,40 @@
+{
+ "last_updated": "2026-12-12T09:12:00-03:00",
+ "people": [
+  {
+   "id": "mauro",
+   "followers": 5135,
+   "goal": 12000,
+   "track_start": 4981,
+   "score_pct": 2.194
+  },
+  {
+   "id": "lucas",
+   "followers": 3893,
+   "goal": 10000,
+   "track_start": 3807,
+   "score_pct": 1.3887
+  },
+  {
+   "id": "joaquin",
+   "followers": 9465,
+   "goal": 20000,
+   "track_start": 9437,
+   "score_pct": 0.2651
+  },
+  {
+   "id": "juan",
+   "followers": 344,
+   "goal": 1000,
+   "track_start": 344,
+   "score_pct": 0
+  },
+  {
+   "id": "matias",
+   "followers": 2684,
+   "goal": 10000,
+   "track_start": 2687,
+   "score_pct": -0.041
+  }
+ ]
+}
